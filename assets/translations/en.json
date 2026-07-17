@@ -1,0 +1,87 @@
+{
+  "app_name": "Wazzfly",
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "loading": "Loading…",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "send": "Send",
+    "search": "Search",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "close": "Close",
+    "logout": "Log out"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "current_password": "Current password",
+    "new_password": "New password",
+    "confirm_password": "Confirm password",
+    "forgot_password": "Forgot your password?",
+    "change_password": "Change password",
+    "logout_confirm": "Are you sure you want to sign out?"
+  },
+  "tabs": {
+    "home": "Home",
+    "projects": "Projects",
+    "wallet": "Wallet",
+    "chats": "Chats",
+    "profile": "Profile"
+  },
+  "projects": {
+    "my_projects": "My projects",
+    "browse": "Browse projects",
+    "new_project": "New project",
+    "open": "Open",
+    "in_progress": "In progress",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "rejected": "Rejected",
+    "milestones": "Milestones",
+    "deliver": "Deliver",
+    "approve": "Approve",
+    "reject": "Reject",
+    "assign_freelancer": "Assign freelancer"
+  },
+  "wallet": {
+    "balance": "Balance",
+    "charge": "Charge",
+    "withdraw": "Withdraw",
+    "transactions": "Transactions",
+    "banks": "Banks",
+    "add_bank": "Add bank"
+  },
+  "tickets": {
+    "title": "Support tickets",
+    "new_ticket": "New ticket",
+    "type_refund": "Refund",
+    "type_scam": "Scam",
+    "submit_ticket": "Submit ticket"
+  },
+  "reviews": {
+    "title": "Reviews",
+    "write_a_review": "Write a review",
+    "rating": "Rating",
+    "comment": "Comment",
+    "post": "Post review",
+    "no_reviews": "No reviews yet."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "app_info": "App info"
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Local dev uses plain HTTP (10.0.2.2, LAN IP, localhost). Android 9+ blocks
+  cleartext unless explicitly allowed. Domain-only rules are unreliable for IP
+  literals on some API levels, so we allow cleartext globally in debug-style
+  builds. Ship production with HTTPS and tighten this config.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,87 @@
+{
+  "app_name": "وازفلاي",
+  "common": {
+    "ok": "حسناً",
+    "cancel": "إلغاء",
+    "retry": "إعادة المحاولة",
+    "loading": "جارٍ التحميل…",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "send": "إرسال",
+    "search": "بحث",
+    "submit": "إرسال",
+    "back": "رجوع",
+    "next": "التالي",
+    "done": "تم",
+    "close": "إغلاق",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "current_password": "كلمة المرور الحالية",
+    "new_password": "كلمة المرور الجديدة",
+    "confirm_password": "تأكيد كلمة المرور",
+    "forgot_password": "نسيت كلمة المرور؟",
+    "change_password": "تغيير كلمة المرور",
+    "logout_confirm": "هل أنت متأكد من تسجيل الخروج؟"
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "projects": "المشاريع",
+    "wallet": "المحفظة",
+    "chats": "المحادثات",
+    "profile": "الملف الشخصي"
+  },
+  "projects": {
+    "my_projects": "مشاريعي",
+    "browse": "تصفح المشاريع",
+    "new_project": "مشروع جديد",
+    "open": "متاح",
+    "in_progress": "قيد التنفيذ",
+    "completed": "مكتمل",
+    "cancelled": "ملغى",
+    "rejected": "مرفوض",
+    "milestones": "المراحل",
+    "deliver": "تسليم",
+    "approve": "اعتماد",
+    "reject": "رفض",
+    "assign_freelancer": "تعيين مستقل"
+  },
+  "wallet": {
+    "balance": "الرصيد",
+    "charge": "شحن",
+    "withdraw": "سحب",
+    "transactions": "المعاملات",
+    "banks": "البنوك",
+    "add_bank": "إضافة بنك"
+  },
+  "tickets": {
+    "title": "تذاكر الدعم",
+    "new_ticket": "تذكرة جديدة",
+    "type_refund": "استرجاع",
+    "type_scam": "احتيال",
+    "submit_ticket": "إرسال التذكرة"
+  },
+  "reviews": {
+    "title": "التقييمات",
+    "write_a_review": "كتابة تقييم",
+    "rating": "التقييم",
+    "comment": "تعليق",
+    "post": "نشر التقييم",
+    "no_reviews": "لا توجد تقييمات بعد."
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "language": "اللغة",
+    "english": "الإنجليزية",
+    "arabic": "العربية",
+    "app_info": "حول التطبيق"
+  }
+}
